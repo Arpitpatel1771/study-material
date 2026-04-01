@@ -4,7 +4,7 @@
 
 This is a personal knowledge base built with **Docsify** — a documentation site generator that serves `.md` files as a navigable website. The goal is to serve as a structured, self-contained learning resource that grows on demand.
 
-The owner is a **backend developer with ~4 years of experience**, primarily from startups. Their knowledge is broad but sparse — they know enough to be dangerous but lack depth in most areas. The target depth for all content is **intermediate** — enough to understand concepts clearly, discuss them confidently in technical interviews, and apply them in real projects. Not a beginner tutorial, not an expert deep dive.
+The target depth for all content is **expert** — enough to understand concepts clearly, discuss them confidently in technical interviews, and apply them in real projects. Not a beginner tutorial, not a halfway explanation of topics, a complete clear explanation of concepts.
 
 ---
 
